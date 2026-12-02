@@ -1,161 +1,117 @@
-TD-Algo-Evolutionnaires
+# 💻 Travaux Dirigés — Algorithmes d’Optimisation
 
-Réalisé par : Hana Ben Hmad
+<p align="center">
+  **Dépôt de travaux pratiques en algorithmique et optimisation**
+  
+  *Implémentations, expérimentations et résolution de problèmes*
+</p>
 
-Présentation du dépôt
+---
 
-Ce dépôt regroupe les travaux pratiques portant sur les métaheuristiques et les algorithmes d'optimisation, notamment :
+## 📚 Présentation
 
-Algorithmes génétiques
+Ce dépôt regroupe différents travaux dirigés consacrés aux **algorithmes d’optimisation**. Il contient des implémentations en Python, des exercices pratiques et des documents PDF présentant les problèmes étudiés.
 
-Optimisation par colonies de fourmis (ACO)
+Les méthodes abordées comprennent notamment les algorithmes génétiques, les colonies de fourmis, l’optimisation par essaim particulaire et les méthodes de recherche locale.
 
-Optimisation par essaim particulaire (PSO)
+## 🗂️ Organisation du dépôt
 
-Recherche tabou
+| Dossier | Contenu |
+|---|---|
+| 📁 `sujet_ACO_et_sac_a_dos/` | Sujet ACO et problème du sac à dos |
+| 📁 `sac-a-dos/` | Résolution du problème du sac à dos |
+| 📁 `TSP/` | Problème du voyageur de commerce |
+| 📁 `Cedule/` | Problème de planification |
+| 📁 `labyrnthe/` | Résolution d’un labyrinthe |
+| 📁 `GRILLE-PAIR-JETON/` | Problème de grille et de jetons |
+| 📁 `magasin/` | Problème d’optimisation lié au magasin |
+| 📁 `td4/` | Exercices du TD 4 |
 
-Recuit simulé
+## 🧠 Algorithmes étudiés
 
-Contenu du dépôt
+- **Algorithmes génétiques** : recherche de solutions par évolution d’une population.
+- **ACO — Ant Colony Optimization** : optimisation par colonies de fourmis.
+- **PSO — Particle Swarm Optimization** : optimisation par essaim particulaire.
+- **Recherche tabou** : exploration de solutions avec une mémoire des mouvements.
+- **Recuit simulé** : recherche d’une solution optimale par exploration progressive.
 
-1. TD ACO et problème du sac à dos
+## 🧩 Principaux travaux
 
-Dossier : sujet_ACO_et_sac_a_dos/
+### 🎒 Problème du sac à dos
+Étude et résolution du problème du sac à dos à l’aide de méthodes d’optimisation.
 
-exercice1.py : exercice 1 du TD ACO.
+### 🚗 Voyageur de commerce — TSP
+Recherche d’un circuit de distance minimale reliant plusieurs villes.
 
-exercice2.py : exercice 2 du TD ACO.
+**Algorithmes présents :** ACO, PSO, génétique, recherche tabou et recuit simulé.
 
-Compte_rendu_ACO_sac_a_dos.pdf : compte rendu du travail.
+### 📅 Planification — Cedule
+Application de plusieurs méthodes d’optimisation à un problème de planification.
 
-2. Problème du sac à dos
+### 🧩 Labyrinthe
+Utilisation d’un algorithme génétique pour rechercher un chemin dans un labyrinthe.
 
-Dossier : sac-a-dos/
+### 🎲 Grille et jetons
+Étude d’un problème de grille à l’aide de méthodes algorithmiques.
 
-ACO.py : algorithme des colonies de fourmis.
+### 🏪 Magasin
+Travail pratique autour d’un problème d’optimisation lié au magasin.
 
-ALGO-GENETIQUE.py : algorithme génétique.
+## ⚙️ Technologies utilisées
 
-PSO.py : optimisation par essaim particulaire.
+| Technologie | Utilisation |
+|---|---|
+| 🐍 Python | Programmation des algorithmes |
+| 📄 PDF | Présentation des sujets et résultats |
+| 🌐 GitHub | Gestion et partage du code |
 
-RICUIT-SIMULE.py : méthode du recuit simulé.
+## ▶️ Exécution
 
-TABOU.py : recherche tabou.
+Pour commencer, cloner le dépôt :
 
-Sac_a_dos_Hana_Benhmad.pdf : compte rendu.
+```bash
+git clone https://github.com/hanabenhmadd-12/TD-Algo-Evolutionnaires.git
+```
 
-3. Problème du voyageur de commerce (TSP)
+Accéder au dossier du projet :
 
-Dossier : TSP/
+```bash
+cd TD-Algo-Evolutionnaires
+```
 
-ACO.py : algorithme ACO.
+Exemple d’exécution :
 
-PSO.py : algorithme PSO.
-
-genetique.py : algorithme génétique.
-
-ricuit-simule.py : recuit simulé.
-
-tabou.py : recherche tabou.
-
-TSP_Voyageur_de_Commerce_Hana_Benhmad_corrige.pdf : compte rendu.
-
-4. Ordonnancement de la maintenance des centrales
-
-Dossier : Cedule/
-
-ACO.py : algorithme ACO.
-
-PSO.py : algorithme PSO.
-
-cedule.py : programme du problème de maintenance.
-
-genetique.py : algorithme génétique.
-
-ricuit simule.py : recuit simulé.
-
-tabou.py : recherche tabou.
-
-Compte_rendu_maintenance_AG.pdf : compte rendu.
-
-5. Problème du labyrinthe
-
-Dossier : labyrnthe/
-
-genetique.py : résolution du labyrinthe par algorithme génétique.
-
-Labyrinthe_Algorithme_Genetique_Hana_Benhmad.pdf : compte rendu.
-
-6. Grille paire de jetons
-
-Dossier : GRILLE-PAIR-JETON/
-
-Programme de résolution du problème de la grille avec algorithme génétique.
-
-Compte rendu PDF.
-
-7. Problème du magasin
-
-Dossier : magasin/
-
-Programmes et fichiers relatifs au problème du magasin.
-
-8. TD4
-
-Dossier : td4/
-
-exercice1-td4.py : exercice 1 du TD4.
-
-exercice3-td4.py : exercice 3 du TD4.
-
-exercice4-td4.py : exercice 4 du TD4.
-
-Compte_rendu_TP4_Hana_Ben_Hmad.pdf : compte rendu.
-
-9. Autres exercices à la racine du dépôt
-
-exercice1.py : exercice 1 du TD ACO.
-
-exercice2.py : exercice 2 du TD ACO.
-
-aco_sac_a_dos.py : application de l'algorithme ACO au problème du sac à dos.
-
-ex2_transport_tabou.py : problème de transport par recherche tabou.
-
-ex3_tsp_tabou_recuit.py : problème du voyageur de commerce par recherche tabou et recuit simulé.
-
-Exécution des programmes
-
-Les programmes Python doivent être exécutés depuis leur dossier respectif.
-
-Exemples :
-
-# Problème du sac à dos
-cd sac-a-dos
-python ACO.py
-python ALGO-GENETIQUE.py
-python PSO.py
-python RICUIT-SIMULE.py
-python TABOU.py
-
-# Problème TSP
-cd ../TSP
-python ACO.py
-python PSO.py
+```bash
+cd TSP
 python genetique.py
-python ricuit-simule.py
-python tabou.py
+```
 
-# Problème de maintenance
+Autres exemples :
+
+```bash
+cd ../sac-a-dos
+python aco_sac_a_dos.py
+```
+
+```bash
 cd ../Cedule
-python ACO.py
-python PSO.py
-python cedule.py
 python genetique.py
-python tabou.py
+```
 
-Objectif du travail
+> **Remarque :** les noms des scripts peuvent varier selon le dossier. Vérifier le nom du fichier avant de lancer une commande.
 
-L'objectif de ces travaux pratiques est d'étudier, d'implémenter et de comparer différentes métaheuristiques pour résoudre des problèmes d'optimisation combinatoire et de recherche de solutions.
+## 🎯 Objectifs pédagogiques
 
-Les résultats et les comptes rendus sont regroupés dans les dossiers correspondants.
+- Comprendre le fonctionnement des algorithmes d’optimisation.
+- Mettre en pratique différentes méthodes de résolution.
+- Comparer les approches et leurs résultats.
+- Développer des solutions en Python.
+- Analyser les performances des algorithmes.
+
+---
+
+<p align="center">
+  **Réalisé par Hana Benhmad**
+  
+  *Travaux dirigés — Algorithmique et optimisation*
+</p>
